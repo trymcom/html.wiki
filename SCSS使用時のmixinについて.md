@@ -1,4 +1,4 @@
-* [textHidden](#textHidden) テキストをエリア外に飛ばして非表示にする
+* [textHidden](#texthidden) テキストをエリア外に飛ばして非表示にする
 * [flex](#flex) 要素をflexにする
 * [bgHeight](#bgHeight) 高さをリキッドにする
 * [gradient](#gradient) グラデーションを出力
