@@ -1,10 +1,24 @@
+## SASS利用時の設定
+
+サイトによってscssファイルが残っていても、cssで更新されていたり、紛らわしいケースが結構あるので、今後のルールを統一します。
+
+1.今後、新しいサイトについては原則、scssで更新。
+
+2.書き出し形式は「compressed」にする  
+KOARAの場合、環境設定で変更してください。  
+※ただし、既存のものは環境設定が優先されないため、個別に設定するか、一旦削除する必要あり。
+
+compressedで出力されていた場合、scssで更新されているとわかると思うので、どちらを更新したら良いか判断しやすくなると思います。
+
+## mixinについて
+
 * [textHidden](#texthidden) テキストをエリア外に飛ばして非表示にする
 * [flex](#flex) 要素をflexにする
 * [bgHeight](#bgHeight) 高さをリキッドにする
 * [gradient](#gradient) グラデーションを出力
 
 <a id="textHidden"></a>
-## textHidden
+### textHidden
 テキストをエリア外に飛ばして非表示にする
 
 SCSS
@@ -26,7 +40,7 @@ div {
 ```
 
 <a id="flex"></a>
-## flex
+### flex
 要素をflexにする
 
 SCSS
@@ -51,7 +65,7 @@ div {
 ```
 
 <a id="bgHeight"></a>
-## bgHeight
+### bgHeight
 高さをリキッドにする
 
 SCSS
@@ -72,7 +86,7 @@ div {
 ```
 
 <a id="gradient"></a>
-## gradient
+### gradient
 グラデーションを出力
 
 SCSS
