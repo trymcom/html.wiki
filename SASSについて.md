@@ -17,6 +17,7 @@ compressedで出力されていた場合、scssで更新されているとわか
 * [flex](#flex) 要素をflexにする
 * [bgHeight](#bgHeight) 高さをリキッドにする
 * [gradient](#gradient) グラデーションを出力
+* [serif](#serif) MS明朝のアンチエイリアス対策
 
 <a id="textHidden"></a>
 ### textHidden
@@ -114,3 +115,22 @@ div {
 ```
 
 ※verticalで縦、horizontalで横、circleで円形になります。
+
+<a id="serig"></a>
+### serif
+MS明朝のアンチエイリアス対策
+
+SCSS
+```scss
+div {
+  @include serif;
+}
+```
+
+CSS
+```css
+div {
+  font-family: $serif;
+  -ms-transform: rotate(0.028deg);
+}
+```
