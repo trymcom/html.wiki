@@ -130,7 +130,7 @@ div {
 CSS
 ```css
 div {
-  font-family: $serif;
+  font-family: "游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "HG明朝E", "ＭＳ Ｐ明朝", "ＭＳ 明朝", serif;
   -ms-transform: rotate(0.028deg);
 }
 ```
