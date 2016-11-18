@@ -105,7 +105,7 @@ pc_aaa.jpgとsp_aaa.jpgをウィンドウが指定サイズになった時に自
 ## share
 各SNSへのシェアボタンを簡単に設置。
 ```html
-<ul>  
+<ul class="share">  
   <li class="facebookShare"><a href="">Facebook</a></li>
   <li class="googleShare"><a href="">Google +</a></li>
   <li class="pinterestShare"><a href="">Pinterest</a></li>
