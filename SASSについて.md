@@ -91,7 +91,7 @@ compressedで出力されていた場合、scssで更新されているとわか
     display: block;
   }
 }
-/* サイズ未指定の場合 min-width 768px */
+/* サイズ未指定の場合 max-width 768px */
 @media screen and (max-width: 48em) {
   div {
     background: red;
