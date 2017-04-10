@@ -12,12 +12,110 @@ KOARAの場合、環境設定で変更してください。
 compressedで出力されていた場合、scssで更新されているとわかると思うので、どちらを更新したら良いか判断しやすくなると思います。
 
 ## mixinについて
-
+* [mq](#mq) メディアクエリ
 * [textHidden](#texthidden) テキストをエリア外に飛ばして非表示にする
 * [flex](#flex) 要素をflexにする
 * [bgHeight](#bgHeight) 高さをリキッドにする
 * [gradient](#gradient) グラデーションを出力
 * [serif](#serif) MS明朝のアンチエイリアス対策
+
+<a id="mq"></a>
+### mq
+
+メディアクエリ用ミックスイン。  
+下記のように利用できます。
+
+### Sass
+```scss
+/* 指定できる引数
+ * sm = 340
+ * md = 768
+ * lg = 1024
+ * xl = 1200
+ */
+
+/* サイズ未指定の場合 min-width 769px */
+@include mq('min') {
+ div {
+   background: blue;
+ }
+}
+
+/* min-width 321px */
+@include mq('min', 'sm') { 
+ div {
+   display: block;
+ }
+}
+
+/* サイズ未指定の場合 min-width 768px */
+@include mq('max') { // 
+ div {
+   background: red;
+ }
+}
+
+/* max-width 1024px */
+@include mq('max', 'lg') { // 引数でサイズ指定可能
+ div {
+   background: red;
+ }
+}
+
+/* サイズ未指定の場合 min-width 769px max-width 1024 */
+@include mq('min-max') {
+ div {
+   opacity: .5;
+ }
+}
+
+/* min-width 341px max-width 768px */
+@include mq('min-max', 'sm', 'md') { // 引数でサイズ指定可能
+ div {
+   display: block;
+ }
+}
+```
+
+### CSS
+```css
+/* サイズ未指定の場合 min-width 769px */
+@media screen and (min-width: 48.0625em) {
+  div {
+    background: blue;
+  }
+}
+/* min-width 321px */
+@media screen and (min-width: 21.3125em) {
+  div {
+    display: block;
+  }
+}
+/* サイズ未指定の場合 min-width 768px */
+@media screen and (max-width: 48em) {
+  div {
+    background: red;
+  }
+}
+/* max-width 1024px */
+@media screen and (max-width: 64em) {
+  div {
+    background: red;
+  }
+}
+/* サイズ未指定の場合 min-width 769px max-width 1024 */
+@media screen and (min-width: 48.0625em) and (max-width: 64em) {
+  div {
+    opacity: .5;
+  }
+}
+/* min-width 341px max-width 768px */
+@media screen and (min-width: 21.3125em) and (max-width: 48em) {
+  div {
+    display: block;
+  }
+}
+```
 
 <a id="textHidden"></a>
 ### textHidden
