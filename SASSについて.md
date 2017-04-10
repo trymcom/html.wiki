@@ -49,7 +49,7 @@ compressedで出力されていた場合、scssで更新されているとわか
 }
 
 /* サイズ未指定の場合 min-width 768px */
-@include mq('max') { // 
+@include mq('max') {
  div {
    background: red;
  }
